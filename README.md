@@ -2,7 +2,7 @@
 
 ![Animated Rahkaran ERP core exchanging requests and responses with four client APIs](docs/media/payvandgate-hero.gif)
 
-[4K motion graphic](docs/media/payvandgate-hero-4k.mp4) · [Render source](tools/render_hero.py)
+
 
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![CI workflow](https://img.shields.io/badge/CI-workflow-grey)](.github/workflows/ci.yml) ![Style](https://img.shields.io/badge/style-ESLint-4930aa) ![Stack](https://img.shields.io/badge/stack-TypeScript%20%2F%20Java-2776ac) ![Latency](https://img.shields.io/badge/ERP_latency-not_measured-lightgrey)
 
